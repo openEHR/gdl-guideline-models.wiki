@@ -1,0 +1,381 @@
+= Archetypes sharing status
+:toc: macro
+:toc-title: Content
+
+toc::[]
+
+== Summary
+
+Archetypes ready for sharing: 63
+
+Archetypes shared: 6
+
+== Archetypes ready for sharing
+
+=== Cardiology
+
+|===
+|Archetype ID|Archetype Concept|Guideline
+
+|openEHR-EHR-OBSERVATION.cahp.v0
+|CAHP (Cardiac Arrest Hospital Prognosis) Score
+|https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/cahp_guideline/1?language=en[CAHP Score]
+
+|openEHR-EHR-OBSERVATION.procam.v0
+|Cardiovascular Risk PROCAM Score
+|https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/PROCAM_score_guideline/1?language=en[PROCAM Score]
+
+|openEHR-EHR-OBSERVATION.detsky_cardiac_risk.v0
+|Detsky cardiac risk index
+|https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/guideline/Detsky_cardiac_risk_index?version=1&languageCode=en[Detsky cardiac risk index]
+
+|openEHR-EHR-OBSERVATION.he_macs.v0
+|History and Electrocardiogram-only Manchester Acute Coronary Syndromes (HE-MACS)
+|https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/HE_MACS/1?language=en[HE-MACS]
+
+|openEHR-EHR-OBSERVATION.improve_risk_for_vte.v0
+|IMPROVE Risk Score for Venous Thromboembolism (VTE)
+|https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/IMPROVE_Risk_Score_VTE_guideline/1?language=en[IMPROVE Risk Score for VTE]
+
+|openEHR-EHR-OBSERVATION.improvedd.v0
+|IMPROVEDD Risk Score for Venous Thromboembolism (VTE)
+|https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/IMPROVEDD_risk_score/1?language=en[IMPROVEDD Risk Score for VTE]
+
+|openEHR-EHR-OBSERVATION.ohfrs.v0
+|Ottawa Heart Failure Risk Scale (OHFRS)
+|https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/Ottawa_Heart_Failure_Risk_Scale_OHFRS_guideline/1?language=en[OHFRS]
+
+|openEHR-EHR-OBSERVATION.save.v0
+|Survival after Veno-Arterial ECMO (SAVE) score
+|https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/SAVE_score/1?language=en[SAVE score]
+
+|openEHR-EHR-OBSERVATION.t_macs.v0
+|Troponin-only Manchester Acute Coronary Syndromes (T-MACS) Decision Aid
+|https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/T_MACS/1?language=en[T-MACS]
+
+|===
+
+=== Dermatology
+
+|===
+|Archetype ID|Archetype Concept|Guideline
+
+|openEHR-EHR-OBSERVATION.scorad.v0
+|SCORing Atopic Dermatitis (SCORAD)
+|https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/SCORAD_guideline/1?language=en[SCORAD]
+
+|openEHR-EHR-OBSERVATION.scorten.v0
+|SCORTEN scale
+|https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/SCORTEN_scale_guideline/1?language=en[SCORTEN scale]
+
+|openEHR-EHR-OBSERVATION.uas.v0
+|Urticaria Activity Score (UAS)
+|https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/UAS_guideline/1?language=en[UAS]
+
+|===
+
+=== Emergency Medicine
+
+|===
+|Archetype ID|Archetype Concept|Guideline
+
+|openEHR-EHR-OBSERVATION.four_level_pulmonary_embolism_clinical_probability.v0
+|4-Level Pulmonary Embolism Clinical Probability Score (4PEPS)
+|https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/four_level_pulmonary_embolism_clinical_probability_score/1?language=en[4-Level Pulmonary Embolism Clinical Probability Score (4PEPS)]
+
+|openEHR-EHR-OBSERVATION.msofa.v0
+|Modified Sequential Organ Failure Assessment (mSOFA) score
+|https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/mSOFA_Score_guideline/1?language=en[mSOFA Score]
+
+|openEHR-EHR-OBSERVATION.nedocs.v0
+|NEDOCS score
+|https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/NEDOCS_score_for_emergency_department_overcrowding/1?language=en[NEDOCS score for emergency department overcrowding]
+
+|openEHR-EHR-OBSERVATION.pedocs.v0
+|PEDOCS score
+|https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/Pediatric_emergency_department_overcrowding_scale_PEDOCS/1?language=en[PEDOCS score for pediatric emergency department overcrowding]
+
+|openEHR-EHR-OBSERVATION.pss_3.v0
+|Patient Safety Screener 3 (PSS-3)
+|https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/PSS_3_guideline/1?language=en[Patient Safety Screener 3 (PSS-3)]
+
+|openEHR-EHR-OBSERVATION.rosier.v0
+|Recognition of stroke in the emergency room (ROSIER)
+|https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/Recognition_of_stroke_in_the_emergency_room_ROSIER_scale/1?language=en[Recognition of Stroke in the Emergency Room ROSIER Scale]
+
+|openEHR-EHR-OBSERVATION.sgarbossa.v0
+|Sgarbossa's criteria
+|https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/Sgarbossas_criteria_for_MI_in_LBBB/1?language=en[Sgarbossa's criteria for MI in LBBB]
+
+|===
+
+=== Gastroenterology
+
+|===
+|Archetype ID|Archetype Concept|Guideline
+
+|openEHR-EHR-OBSERVATION.aih_score_revised.v0
+|Revised original score for Autoimmune Hepatitis (AIH)
+|https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/AIH_Revised_Original_Score_guideline/1?language=en[Revised Original Score for Autoimmune Hepatitis (AIH)]
+
+|openEHR-EHR-OBSERVATION.balthazar.v0
+|Balthazar score
+|https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/Balthazar_score_guideline/1?language=en[Balthazar score]
+
+|openEHR-EHR-OBSERVATION.mayo.v0
+|Mayo score for ulcaerative colitis
+|https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/Mayo_score_ulcerative_colitis/1?language=en[Mayo score]
+
+|openEHR-EHR-OBSERVATION.mumtaz.v0
+|Mumtaz score
+|https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/Mumtaz_score_for_readmission_in_cirrhosis/1?language=en[Mumtaz score for readmission in cirrhosis]
+
+|openEHR-EHR-OBSERVATION.tg18_cholecystitis.v0
+|Tokyo guidelines for acute cholecystitis 2018 (TG18)
+|https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/Tokyo_Guidelines_Acute_Cholecystitis_2018_guideline/1?language=en[Tokyo Guidelines for Acute Cholecystitis 2018]
+
+|openEHR-EHR-OBSERVATION.glasgow_pancreatitis.v0
+|Glasgow pancreatitis score
+|https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/guideline/Glasgow_Pancreatitis_score?version=1&languageCode=en[Glasgow pancreatitis score]
+
+|openEHR-EHR-OBSERVATION.wexner.v0
+|Wexner score for Obstructed Defecation Syndrome (ODS)
+|https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/Wexner_score_ODS/1?language=en[Wexner Score for Obstructed Defecation Syndrome (ODS)]
+
+|===
+
+=== Geriatrics
+
+|===
+|Archetype ID|Archetype Concept|Guideline
+
+|openEHR-EHR-OBSERVATION.fes-i_.v0
+|Falls Efficacy Scale-I (FES-I)
+|https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/Falls_Efficacy_Scale_International/1?language=en[FES-I]
+
+|openEHR-EHR-OBSERVATION.norton.v0
+|Norton score for pressure ulcer risk
+|https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/Norton_Score/1?language=en[Norton score]
+
+|===
+
+=== Intensive Care
+
+|===
+|Archetype ID|Archetype Concept|Guideline
+
+|openEHR-EHR-OBSERVATION.apache_ii.v0
+|Acute Physiology And Chronic Health Evaluation (APACHE) II Score
+|https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/APACHE_II_calculator.v1.0/1.0.0?language=en[APACHE II]
+
+|===
+
+=== Neurology
+
+|===
+|Archetype ID|Archetype Concept|Guideline
+
+|openEHR-EHR-OBSERVATION.rcvs2.v0
+|RCVS₂ Score for Reversible Cerebral Vasoconstriction Syndrome
+|https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/rcvs2_guideline/1?language=en[RCVS2 Score]
+
+|openEHR-EHR-OBSERVATION.rope.v0
+|Risk of Paradoxical Embolism (RoPE) score
+|https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/RoPE_Score_guideline/1?language=en[RoPE Score]
+
+|openEHR-EHR-OBSERVATION.rule_of_7s.v0
+|Rule of 7s
+|https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/Rule_of_7s_for_lyme_meningitis/1?language=en[Rule of 7s for Lyme Meningitis]
+
+|openEHR-EHR-OBSERVATION.sich.v0
+|Secondary Intracerebral Hemorrhage (sICH) score
+|https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/sICH_Score_guideline/1?language=en[sICH Score]
+
+|openEHR-EHR-OBSERVATION.mcdonald_criteria_for_ms.v0
+|McDonald criteria for multiple sclerosis
+|https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/Mcdonald_ms_2017_guideline/1?language=en[McDonald criteria for ms]
+
+|openEHR-EHR-OBSERVATION.moca.v0
+|Montreal Cognitive Assessment (MoCA)
+|https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/MoCA_guideline/1?language=en[Montreal Cognitive Assessment (MoCA)]
+
+|openEHR-EHR-OBSERVATION.nihss.v0
+|NIH Stroke Scale (NIHSS)
+|https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/NIHSS_calculator.v1.0/1.0.0?language=en[National Institutes of Health Stroke Scale (en)], https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/NIHSS_calculator.v1.0/1.0.0?language=sv[(sv)]
+
+|===
+
+=== Nephrology
+
+|===
+|Archetype ID|Archetype Concept|Guideline
+
+|openEHR-EHR-OBSERVATION.rifle_criteria.v0
+|RIFLE criteria for Acute Kidney Injury (AKI)
+|https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/RIFLE_Criteria_guideline/1?language=en[RIFLE Criteria for Acute Kidney Injury (AKI)]
+
+|===
+
+=== Oncology
+
+|===
+|Archetype ID|Archetype Concept|Guideline
+
+|openEHR-EHR-OBSERVATION.acr_ti_rads.v0
+|ACR TI-RADS Calculator for Thyroid Nodules
+|https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/ACR_TI-RADS_calculator/1?language=en[ACR TI-RADS Calculator for Thyroid Nodules]
+
+|openEHR-EHR-OBSERVATION.mascc.v0
+|Febrile neutropenia MASCC score
+|https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/MASCC_risk_index/1?language=en[MASCC score]
+
+|openEHR-EHR-OBSERVATION.prevail.v0
+|PREVAIL model for prostate cancer survival
+|https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/PREVAIL_Model_guideline/1?language=en[PREVAIL model]
+
+|openEHR-EHR-OBSERVATION.mrecist.v0
+|Modified Response Evaluation Criteria in Solid Tumors (mRECIST)
+|https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/mRECIST/1?language=en[mRECIST]
+
+|openEHR-EHR-OBSERVATION.rmi.v0
+|Risk of malignancy index (RMI) for ovarian cancer
+|https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/Risk_of_malignancy_index_RMI_for_ovarian_cancer/1?language=en[Risk of Malignancy Index (RMI) for Ovarian Cancer]
+
+|openEHR-EHR-OBSERVATION.multiple_myeloma_response_criteria.v0
+|Multiple myeloma response criteria
+|https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/Multiple_Myeloma_Response_Criteria/1?language=en[Multiple Myeloma Response Criteria]
+
+|===
+
+=== Pediatrics
+
+|===
+|Archetype ID|Archetype Concept|Guideline
+
+|openEHR-EHR-OBSERVATION.capd.v0
+|Cornell Assessment of Pediatric Delirium (CAPD)
+|https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/Cornell_Assessment_of_Pediatric_Delirium/1?language=en[Cornell Assessment of Pediatric Delirium (CAPD)]
+
+|openEHR-EHR-OBSERVATION.thompson.v0
+|Thompson Score for Hypoxic Ischaemic Encephalopathy (HIE)
+|https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/Thompson_score/1?language=en[Thompson score]
+
+|openEHR-EHR-OBSERVATION.wat.v0
+|Withdrawal assessment tool (WAT-1) for pediatric withdrawal
+|https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/Withdrawal_Assessment_Tool_for_pediatric_withdrawal/1?language=en[Withdrawal Assessment Tool (WAT-1) for Pediatric Withdrawal]
+
+|===
+
+=== Pharmacology
+
+|===
+|Archetype ID|Archetype Concept|Guideline
+
+|openEHR-EHR-OBSERVATION.warfarin_bleeding_risk.v0
+|Warfarin Bleeding Risk Score
+|https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/Warfarin_Bleeding_Risk_Score_guideline/1?language=en[Warfarin Bleeding Risk Score]
+
+|===
+
+=== Primary care
+
+|===
+|Archetype ID|Archetype Concept|Guideline
+
+|openEHR-EHR-OBSERVATION.fss.v0
+|Fatigue Severity Scale (FSS)
+|https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/Fatigue_Severity_Scale_FSS_guideline/1?language=en[Fatigue Severity Scale (FSS)]
+
+|openEHR-EHR-OBSERVATION.lefs.v0
+|Lower Extremity Functional Scale (LEFS)
+|https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/guideline/LEFS?version=1&languageCode=en[Lower Extremity Functional Scale (LEFS)]
+
+|openEHR-EHR-OBSERVATION.morse_fall.v0
+|Morse Fall Scale
+|https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/Morse_Fall_Scale_guideline/1?language=en[Morse Fall Scale]
+
+|openEHR-EHR-OBSERVATION.uefi.v0
+|Upper Extremity Functional Index (UEFI)
+|https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/UEFI_guideline/1?language=en[Upper Extremity Functional Index (UEFI)]
+
+|===
+
+=== Rheumatology
+
+|===
+|Archetype ID|Archetype Concept|Guideline
+
+|openEHR-EHR-OBSERVATION.basfi.v0
+|Bath Ankylosing Spondylitis Functional Index (BASFI)
+|https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/BASFI_score_guideline/1?language=en[BASFI]
+
+|openEHR-EHR-OBSERVATION.sledai_2k.v0
+|Systemic Lupus Erythematosus Disease Activity Index 2000 (SLEDAI-2K)
+|https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/SLEDAI-2K/1?language=en[SLEDAI-2K]
+
+|===
+
+=== Surgery
+
+|===
+|Archetype ID|Archetype Concept|Guideline
+
+|openEHR-EHR-OBSERVATION.possum.v0
+|POSSUM for Operative Morbidity and Mortality Risk
+|https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/POSSUM_Score_guideline/1?language=en[POSSUM Score]
+
+|openEHR-EHR-OBSERVATION.risk_e.v0
+|RISK-E score
+|https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/RiskE_Score_guideline/1?language=en[RiskE Score for Cardiac Surgery in Active Infective Endocarditis]
+|===
+
+=== Trauma Care
+
+|===
+|Archetype ID|Archetype Concept|Guideline
+
+|openEHR-EHR-OBSERVATION.pediatric_nexus_ii_head_ct_decision.v0
+|Pediatric NEXUS II head CT decision
+|https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/Pediatric_NEXUS_II_Head_CT_Decision_guideline/1?language=en[Pediatric NEXUS II Head CT Decision]
+
+|openEHR-EHR-OBSERVATION.fast.v0
+|Focused Assessment with Sonography for Trauma (FAST)
+|https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/FAST_calculator/1?language=en[FAST]
+
+|===
+
+== Shared archetypes
+
+|===
+|Archetype ID|Archetype Concept|Shared space|Guideline
+
+|openEHR-EHR-OBSERVATION.aldrete_score.v0
+|Aldrete score
+|https://ckm.openehr.org/ckm/archetypes/1013.1.5250[openEHR International CKM]
+|https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/Aldrete_score/1?language=en[Aldrete score]
+
+|openEHR-EHR-OBSERVATION.alsfrs_r.v0
+|Revised Amyotrophic Lateral Sclerosis Functional Rating Scale (ALSFRS-R)
+|https://ckm.openehr.org/ckm/archetypes/1013.1.5399[openEHR International CKM]
+|https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/ALSFRS-R_guideline/1?language=en[ALSFRS-R]
+
+|openEHR-EHR-OBSERVATION.reach_b.v0
+|REACH-B score
+|https://ckm.openehr.org/ckm/archetypes/1013.1.5397[openEHR International CKM]
+|https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/REACH_B_Score_guideline/1?language=en[REACH-B Score]
+
+|openEHR-EHR-OBSERVATION.mskcc_motzer.v0
+|Memorial Sloan-Kettering Cancer Center (MSKCC/Motzer) score
+|https://ckm.openehr.org/ckm/archetypes/1013.1.5398[openEHR International CKM]
+|https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/MSKCC_Motzer_Score_guideline/1?language=en[MSKCC/Motzer Score]
+
+|openEHR-EHR-OBSERVATION.iss.v0, openEHR-EHR-OBSERVATION.iss-revised.v0
+|Revised Multiple Myeloma International Staging System (R-ISS)
+|https://ckm.openehr.org/ckm/archetypes/1013.1.5455[openEHR International CKM - ISS], https://ckm.openehr.org/ckm/archetypes/1013.1.5456[openEHR International CKM - R-ISS]
+|https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/R-ISS_calculator/1?language=en[R-ISS]
+
+|openEHR-EHR-OBSERVATION.trunk_impairment_scale.v0
+|Trunk Impairment Scale (TIS)
+|https://ckm.openehr.org/ckm/archetypes/1013.1.5461[openEHR International CKM]
+|https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/TIS_calculator/1?language=en[Trunk Impairment Scale]
+|===
