@@ -261,7 +261,7 @@ of the rules in a GDL2 guideline.
 |The name should be identical to that of the original source. Any information in a parenthesis should be carried to the value description.
 
 Elements that use the same names for their values should re-use the existing names (terms) instead of recreating them (same at code).
-|To re-use existing terms for a DV_CODED_TEXT click on the '...' icon and from the new dialog window select the desired names.
+|To re-use existing terms for a DV_CODED_TEXT click on the '...' icon and from the new dialog window select the desired names (only possible with the old Archetype Editor).
 
 image::https://github.com/openEHR/gdl-guideline-models/blob/master/img/reuse_terms.png[]
 
@@ -312,7 +312,9 @@ If only to be used at a single point in time, set the default event to 'Any poin
 
 Add the following text in the description: "Default, unspecified point in time or interval event which may be explicitly defined in a template or at run-time."
 
-image::https://github.com/openEHR/gdl-guideline-models/blob/master/img/archetype_events.png[width=700]
+image::https://github.com/openEHR/gdl-guideline-models/blob/master/img/archetype_events_occurrences.png[width=700]
+
+image::https://github.com/openEHR/gdl-guideline-models/blob/master/img/archetype_events_description.png[width=700]
 
 == Protocol
 
