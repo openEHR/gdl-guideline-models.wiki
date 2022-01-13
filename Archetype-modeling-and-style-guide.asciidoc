@@ -78,7 +78,7 @@ An assessment score used to predict the risk of stroke in patients with atrial f
 [quote.excerpt]
 Original version, c 1970
 
-image::https://github.com/gdl-lang/common-clinical-models/blob/master/img/archetype_concept_comment.png[]
+image::https://github.com/openEHR/gdl-guideline-models/blob/master/img/archetype_concept_comment.png[]
 
 |Purpose
 |Record the reason for using this archetype to record data, not to describe the purpose of the score or scale itself.
@@ -155,7 +155,7 @@ Date: Enter the date the archetype was created with the format YYYY-MM-DD
 |If an archetypes is required to be translated use personal information for Name and Email.
 
 Organization: use "Cambio CDS".
-|image::https://github.com/gdl-lang/common-clinical-models/blob/master/img/archetype_translator_information.png[]
+|image::https://github.com/openEHR/gdl-guideline-models/blob/master/img/archetype_translator_information.png[]
 
 |References
 |References within published archetypes should be consistent with Citing Medicine, 2nd edition - 
@@ -168,7 +168,7 @@ Seperate each reference with a new line.
 
 If a reference is available in the https://www.ncbi.nlm.nih.gov/[National Library of Medicine] use the Cite button and on the new dialog select the NLM format.
 
-image::https://github.com/gdl-lang/common-clinical-models/blob/master/img/nlm_cite.png[]
+image::https://github.com/openEHR/gdl-guideline-models/blob/master/img/nlm_cite.png[]
 
 |===
 
@@ -263,7 +263,7 @@ of the rules in a GDL2 guideline.
 Elements that use the same names for their values should re-use the existing names (terms) instead of recreating them (same at code).
 |To re-use existing terms for a DV_CODED_TEXT click on the '...' icon and from the new dialog window select the desired names.
 
-image::https://github.com/gdl-lang/common-clinical-models/blob/master/img/reuse_terms.png[]
+image::https://github.com/openEHR/gdl-guideline-models/blob/master/img/reuse_terms.png[]
 
 It is not possible to re-use existing terms for a DV_ORDINAL within the Archetype Editor. Instead the archetype must be edited outside of archetype editor.
 
@@ -312,7 +312,7 @@ If only to be used at a single point in time, set the default event to 'Any poin
 
 Add the following text in the description: "Default, unspecified point in time or interval event which may be explicitly defined in a template or at run-time."
 
-image::https://github.com/gdl-lang/common-clinical-models/blob/master/img/archetype_events.png[width=700]
+image::https://github.com/openEHR/gdl-guideline-models/blob/master/img/archetype_events.png[width=700]
 
 == Protocol
 
@@ -324,6 +324,6 @@ Add the following text in the comment "For example: local information requiremen
 
 Select "Include all".
 
-image::https://github.com/gdl-lang/common-clinical-models/blob/master/img/archetype_protocol.png[width=700]
+image::https://github.com/openEHR/gdl-guideline-models/blob/master/img/archetype_protocol.png[width=700]
 
-image::https://github.com/gdl-lang/common-clinical-models/blob/master/img/archetype_protocol_comment.png[width=700]
+image::https://github.com/openEHR/gdl-guideline-models/blob/master/img/archetype_protocol_comment.png[width=700]
