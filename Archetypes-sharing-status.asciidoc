@@ -53,6 +53,10 @@ Archetypes shared: 6
 |Troponin-only Manchester Acute Coronary Syndromes (T-MACS) Decision Aid
 |https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/T_MACS/1?language=en[T-MACS]
 
+|openEHR-EHR-OBSERVATION.cart.v0
+|CART (Cardiac Arrest Risk Triage) Score
+|https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/CART_score_guideline/1?language=en[CART Score]
+
 |===
 
 === Dermatology
