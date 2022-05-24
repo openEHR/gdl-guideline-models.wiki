@@ -6,7 +6,7 @@ toc::[]
 
 == Summary
 
-Archetypes ready for sharing: 63
+Archetypes ready for sharing: 64
 
 Archetypes shared: 6
 
@@ -345,6 +345,10 @@ Archetypes shared: 6
 |openEHR-EHR-OBSERVATION.fast.v0
 |Focused Assessment with Sonography for Trauma (FAST)
 |https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/FAST_calculator/1?language=en[FAST]
+
+|openEHR-EHR-OBSERVATION.tash.v0.adl
+|Trauma Associated Severe Hemorrhage (TASH) score
+|https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/tash_score/1?language=en[TASH Score]
 
 |===
 
