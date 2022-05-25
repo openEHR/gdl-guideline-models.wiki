@@ -6,7 +6,7 @@ toc::[]
 
 == Summary
 
-Archetypes ready for sharing: 64
+Archetypes ready for sharing: 65
 
 Archetypes shared: 6
 
@@ -56,6 +56,10 @@ Archetypes shared: 6
 |openEHR-EHR-OBSERVATION.cart.v0
 |CART (Cardiac Arrest Risk Triage) Score
 |https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/CART_score_guideline/1?language=en[CART Score]
+
+|openEHR-EHR-OBSERVATION.timi_ua_nstemi.v0
+|TIMI Risk Score for UA/NSTEMI
+|https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/timi_ua_nstemi/1?language=en[TIMI Risk Score for UA/NSTEMI]
 
 |===
 
