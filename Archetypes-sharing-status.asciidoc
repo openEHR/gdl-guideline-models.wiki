@@ -176,6 +176,10 @@ Archetypes shared: 6
 |Acute Physiology And Chronic Health Evaluation (APACHE) II Score
 |https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/APACHE_II_calculator.v1.0/1.0.0?language=en[APACHE II]
 
+|openEHR-EHR-OBSERVATION.sofa.v0
+|Sequential Organ Failure Assessment (SOFA) Score
+|https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/sofa/1?language=en[SOFA]
+
 |===
 
 === Neurology
