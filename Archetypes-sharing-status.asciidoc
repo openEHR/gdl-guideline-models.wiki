@@ -6,7 +6,7 @@ toc::[]
 
 == Summary
 
-Archetypes ready for sharing: 66
+Archetypes ready for sharing: 67
 
 Archetypes shared: 6
 
@@ -260,6 +260,17 @@ Archetypes shared: 6
 |openEHR-EHR-OBSERVATION.multiple_myeloma_response_criteria.v0
 |Multiple myeloma response criteria
 |https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/Multiple_Myeloma_Response_Criteria/1?language=en[Multiple Myeloma Response Criteria]
+
+|===
+
+=== Orthopedics
+
+|===
+|Archetype ID|Archetype Concept|Guideline
+
+|openEHR-EHR-OBSERVATION.pas_for_ra.v0
+|Patient activity scale (PAS) for rheumatoid arthritis (RA)
+|https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/pas_for_ra/1?language=en[Patient Activity Scale (PAS) for RA]
 
 |===
 
