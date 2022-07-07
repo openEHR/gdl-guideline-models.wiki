@@ -6,7 +6,7 @@ toc::[]
 
 == Summary
 
-Archetypes ready for sharing: 67
+Archetypes ready for sharing: 68
 
 Archetypes shared: 6
 
@@ -168,6 +168,10 @@ Archetypes shared: 6
 |openEHR-EHR-OBSERVATION.norton.v0
 |Norton score for pressure ulcer risk
 |https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/Norton_Score/1?language=en[Norton score]
+
+|openEHR-EHR-OBSERVATION.mns.v0
+|Modified Norton Scale
+|https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/mns/1?language=en[MNS]
 
 |===
 
