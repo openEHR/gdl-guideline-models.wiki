@@ -6,7 +6,7 @@ toc::[]
 
 == Summary
 
-Archetypes ready for sharing: 68
+Archetypes ready for sharing: 69
 
 Archetypes shared: 6
 
