@@ -173,6 +173,9 @@ Archetypes shared: 6
 |Modified Norton Scale
 |https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/mns/1?language=en[MNS]
 
+|openEHR-EHR-OBSERVATION.ems.v0
+|Elderly Mobility Scale (EMS)
+|https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/EMS/1?language=en[EMS]
 |===
 
 === Intensive Care
