@@ -21,6 +21,7 @@
     * [Pediatrics](https://github.com/openEHR/gdl-guideline-models/wiki/Archetypes-sharing-status#pediatrics)
     * [Pharmacology](https://github.com/openEHR/gdl-guideline-models/wiki/Archetypes-sharing-status#pharmacology)
     * [Primary care](https://github.com/openEHR/gdl-guideline-models/wiki/Archetypes-sharing-status#primary-care)
+    * [Pulmonology](https://github.com/openEHR/gdl-guideline-models/wiki/Archetypes-sharing-status#pulmonology)
     * [Rheumatology](https://github.com/openEHR/gdl-guideline-models/wiki/Archetypes-sharing-status#rheumatology)
     * [Surgery](https://github.com/openEHR/gdl-guideline-models/wiki/Archetypes-sharing-status#surgery)
     * [Trauma Care
