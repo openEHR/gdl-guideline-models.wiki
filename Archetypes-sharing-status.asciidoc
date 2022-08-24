@@ -93,7 +93,7 @@ Archetypes shared: 6
 
 |openEHR-EHR-OBSERVATION.bisap.v0
 |BISAP score for pancreatitis mortality
-|https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/BISAP_Score/1?language=en]
+|https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/BISAP_Score/1?language=en[BISAP score]
 
 |openEHR-EHR-OBSERVATION.four_level_pulmonary_embolism_clinical_probability.v0
 |4-Level Pulmonary Embolism Clinical Probability Score (4PEPS)
@@ -345,7 +345,7 @@ Archetypes shared: 6
 
 |openEHR-EHR-OBSERVATION.bap_65.v0
 |BAP-65 score for acute exacerbation of COPD
-|https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/BAP-65_score/1?language=en
+|https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/BAP-65_score/1?language=en[BAP-65 score]
 
 |===
 
