@@ -6,7 +6,7 @@ toc::[]
 
 == Summary
 
-Archetypes ready for sharing: 69
+Archetypes ready for sharing: 71
 
 Archetypes shared: 6
 
@@ -335,6 +335,17 @@ Archetypes shared: 6
 |openEHR-EHR-OBSERVATION.uefi.v0
 |Upper Extremity Functional Index (UEFI)
 |https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/UEFI_guideline/1?language=en[Upper Extremity Functional Index (UEFI)]
+
+|===
+
+=== Pulmonology
+
+|===
+|Archetype ID|Archetype Concept|Guideline
+
+|openEHR-EHR-OBSERVATION.bap_65.v0
+|BAP-65 score for acute exacerbation of COPD
+|https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/BAP-65_score/1?language=en
 
 |===
 
