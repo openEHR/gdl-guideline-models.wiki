@@ -91,6 +91,10 @@ Archetypes shared: 6
 |===
 |Archetype ID|Archetype Concept|Guideline
 
+|openEHR-EHR-OBSERVATION.bisap.v0
+|BISAP score for pancreatitis mortality
+|https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/BISAP_Score/1?language=en]
+
 |openEHR-EHR-OBSERVATION.four_level_pulmonary_embolism_clinical_probability.v0
 |4-Level Pulmonary Embolism Clinical Probability Score (4PEPS)
 |https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/four_level_pulmonary_embolism_clinical_probability_score/1?language=en[4-Level Pulmonary Embolism Clinical Probability Score (4PEPS)]
