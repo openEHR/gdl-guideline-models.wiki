@@ -6,7 +6,7 @@ toc::[]
 
 == Summary
 
-Archetypes ready for sharing: 71
+Archetypes ready for sharing: 72
 
 Archetypes shared: 6
 
@@ -180,6 +180,17 @@ Archetypes shared: 6
 |openEHR-EHR-OBSERVATION.ems.v0
 |Elderly Mobility Scale (EMS)
 |https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/EMS/1?language=en[EMS]
+|===
+
+=== Hematology
+
+|===
+|Archetype ID|Archetype Concept|Guideline
+
+|openEHR-EHR-OBSERVATION.villalta.v0
+|Villalta Score for Post-thrombotic Syndrome (PTS)
+|https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/villalta_score/1?language=en[Villalta score]
+
 |===
 
 === Intensive Care
