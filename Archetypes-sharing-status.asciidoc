@@ -17,6 +17,10 @@ Archetypes shared: 6
 |===
 |Archetype ID|Archetype Concept|Guideline
 
+|openEHR-EHR-OBSERVATION.acef_ii_risk.v0
+|ACEF II risk score for cardiac surgery
+|https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/ACEF-II_Score/1?language=en[ACEF II risk score]
+
 |openEHR-EHR-OBSERVATION.cahp.v0
 |CAHP (Cardiac Arrest Hospital Prognosis) Score
 |https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/cahp_guideline/1?language=en[CAHP Score]
